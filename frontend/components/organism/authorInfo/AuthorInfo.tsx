@@ -11,7 +11,7 @@ import Link from 'next/link'
 
 const AuthorInfo = () => {
    return (
-      <div className="container mx-auto py-12 sm:mt-8 bg-base-200 px-5 sm:px-0 rounded-xl font-work">
+      <div className="container mx-auto py-10 sm:mt-8 bg-base-200 px-5 sm:px-0 rounded-xl font-work">
          <div className="flex items-center justify-center gap-4">
             <div className="avatar">
                <div className="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2">

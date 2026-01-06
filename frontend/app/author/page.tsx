@@ -11,9 +11,7 @@ const Author = () => {
    return (
       <main>
          {/* Author info */}
-         <section>
             <AuthorInfo />
-         </section>
 
       </main>
    )

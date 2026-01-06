@@ -78,7 +78,7 @@ const BannerCard = ({ post, settings }: BannerCardProps) => {
       </Link>
 
       {/* Konten Overlay */}
-      <div className="absolute -bottom-16 left-4 md:left-14 rounded-xl p-4 md:p-10 bg-white dark:bg-gray-800 w-10/12 md:w-7/12 lg:w-6/12 shadow-xl">
+      <div className="absolute -bottom-16 left-4 md:left-14 rounded-xl p-4 md:p-10 bg-white/80 dark:bg-gray-800 w-10/12 md:w-7/12 lg:w-6/12 shadow-xl">
         {/* Category/Tag */}
         <div className="w-fit text-white px-3 py-1.5 bg-primary text-xs md:text-sm rounded-md mb-4 font-medium">
           Featured
@@ -105,7 +105,7 @@ const BannerCard = ({ post, settings }: BannerCardProps) => {
         <div className="flex flex-wrap items-center gap-4">
           <div className="flex items-center gap-3">
             {/* Avatar */}
-            <div className="avatar">
+            {/* <div className="avatar">
               <div className="w-9 h-9 rounded-full bg-gradient-to-r from-primary to-blue-500 flex items-center justify-center">
                 <span className="text-white font-bold text-sm">
                   {settings?.author_name?.charAt(0) || 'A'}
@@ -113,7 +113,6 @@ const BannerCard = ({ post, settings }: BannerCardProps) => {
               </div>
             </div>
             
-            {/* Author Name */}
             <div>
               <p className="text-sm font-medium text-gray-900 dark:text-white">
                 {settings?.author_name || 'Author'}
@@ -123,7 +122,7 @@ const BannerCard = ({ post, settings }: BannerCardProps) => {
                   {formatDate(post.published_at)}
                 </p>
               )}
-            </div>
+            </div> */}
           </div>
 
           {/* Read More Button */}

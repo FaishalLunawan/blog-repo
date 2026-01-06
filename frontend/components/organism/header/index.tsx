@@ -17,10 +17,10 @@ const Header = () => {
    const [sidebarOpen, setSidebarOpen] = React.useState<boolean>(false)
 
    return (
-     <header className="sticky top-0 z-50 bg-base-100duration-300">
-         <div className="container mx-auto font-work">
+     <header className="sticky bg-neutral top-0 z-50 ">
+         <div className="mx-auto font-work">
             {/* Ganti dengan navbar baru */}
-            <div className="navbar bg-base-100 shadow-sm">
+            <div className="navbar shadow-sm">
                {/* Navbar Start - Dropdown Menu */}
                <div className="navbar-start">
                   <div className="dropdown">
@@ -30,7 +30,7 @@ const Header = () => {
                            className="h-5 w-5" 
                            fill="none" 
                            viewBox="0 0 24 24" 
-                           stroke="currentColor"
+                           stroke="white"
                         >
                            <path 
                               strokeLinecap="round" 
@@ -74,7 +74,7 @@ const Header = () => {
                         className="h-5 w-5" 
                         fill="none" 
                         viewBox="0 0 24 24" 
-                        stroke="currentColor"
+                        stroke="white"
                      >
                         <path 
                            strokeLinecap="round" 
@@ -94,8 +94,8 @@ const Header = () => {
                      >
                         <div className="indicator">
                            <svg
-                              stroke="currentColor"
-                              fill="currentColor"
+                              stroke="white"
+                              fill="white"
                               strokeWidth="0"
                               viewBox="0 0 512 512"
                               className="w-5 h-5 text-base-content"
@@ -145,27 +145,6 @@ const Header = () => {
                         ))}
                      </ul>
                   </div>
-
-                  {/* Notification Button */}
-                  <button className="btn btn-ghost btn-circle">
-                     <div className="indicator">
-                        <svg 
-                           xmlns="http://www.w3.org/2000/svg" 
-                           className="h-5 w-5" 
-                           fill="none" 
-                           viewBox="0 0 24 24" 
-                           stroke="currentColor"
-                        >
-                           <path 
-                              strokeLinecap="round" 
-                              strokeLinejoin="round" 
-                              strokeWidth="2" 
-                              d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9" 
-                           />
-                        </svg>
-                        <span className="badge badge-xs badge-primary indicator-item"></span>
-                     </div>
-                  </button>
                </div>
             </div>
          </div>
@@ -186,21 +165,13 @@ export const Logo = ({ ...props }) => (
 
 // Site Favicon svg component
 export const Favicon = ({ ...props }) => (
-   <svg
-      width="158"
-      height="36"
-      viewBox="0 0 158 36"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      {...props}
-   >
-      {/* ... SVG paths tetap sama ... */}
-      <path
-         d="M45.0024 27.8182V9.53181H46.732L53.6504 19.4973H52.6868L59.5805 9.53181H61.31V27.8182H59.3334V12.1827L59.9758 12.4282L53.2057 22.1727H53.1068L46.3614 12.4282L46.9791 12.1827V27.8182H45.0024Z"
-         fill="currentColor"
-      />
-      {/* ... Sisanya tetap sama ... */}
-   </svg>
+   <div className="ring-primary ring-offset-base-100 w-24 rounded-full ring-2 ring-offset-2">
+   <img 
+    src="/icon_circle.png" 
+    alt="logo" 
+    {...props} 
+  />
+  </div>
 )
 
 export default Header
